@@ -1,6 +1,6 @@
 # [Sam Benedict L. Victorino]: FOOP Portfolio
 
-> Grade 12 Pre-CS Learner who takes risks
+> Grade 12 Pre-CS Learner who takes risks with confidence.
 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
