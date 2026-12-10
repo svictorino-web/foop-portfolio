@@ -47,6 +47,8 @@ The program that I'm most proudest of coding is the School Coop Item (Inheritanc
 ### The program that almost made me give up
 The program that almost made me gave up is also the School Coop Item from Classes and Objects. It felt tedious, long and many errors demotivated me from progressing my code.
 
+---
+
 ## What I Learned in Each Topic
 
 Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
@@ -81,10 +83,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
 For me, I am less sure about taking CS or IT. Because of the fact that I used to have an interest in coding but it is frustratingly difficult for me to learn and it will take time for me to completely understand the Java language. However, that does not mean that I will give up after a few failures and disappointments. Other courses don't interest me at all.
-
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
 Explore other courses and choose one wisely. Try to learn the basics of Java, C++, or Lua before you join Pre-CS, because prior knowledge will guarantee you to learn more easily. And rest your mind after a long day or a few frustrating moments while coding, you cannot make a functioning code without a functioning mindset.
